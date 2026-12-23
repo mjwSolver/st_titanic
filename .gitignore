@@ -1,0 +1,17 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Jupyter & Data Science
+.ipynb_checkpoints/
+*.csv
+!training/train.csv
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
