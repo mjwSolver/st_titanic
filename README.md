@@ -17,4 +17,4 @@ app/streamlit_app.py
 
 ### Live App
 
-- **Deployment URL:** `[TBD — add Streamlit Community Cloud URL here]`
+- **Deployment URL:** https://sttitanic-trial.streamlit.app/
